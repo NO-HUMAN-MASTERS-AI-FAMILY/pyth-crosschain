@@ -8,7 +8,7 @@ anyhow                 = { version = "1.0.69" }
 axum                   = { version = "0.6.20", features = ["json", "ws", "macros"] }
 axum-macros            = { version = "0.3.8" }
 base64                 = { version = "0.21.0" }
-borsh                  = { version = "0.10.3" }
+borsh                  = { version = "0.10.4" }
 byteorder              = { version = "1.4.3" }
 dashmap                = { version = "5.4.0" }
 derive_more            = { version = "0.99.17" }
