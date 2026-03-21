@@ -30,7 +30,7 @@ serde_wormhole             = { git = "https://github.com/wormhole-foundation/wor
 lazy_static                = { version = "1.4.0" }
 serde_json                 = { version = "1.0.91" }
 serde                      = { version = "1.0.152", features = ["derive"] }
-tokio                      = { version = "1.23.0", features = ["full"] }
+tokio                      = { version = "1.25.3", features = ["full"] }
 serde_wormhole             = { git = "https://github.com/wormhole-foundation/wormhole" }
 workspaces                 = { version = "0.7.0" }
 wormhole-core              = { git = "https://github.com/wormhole-foundation/wormhole" }

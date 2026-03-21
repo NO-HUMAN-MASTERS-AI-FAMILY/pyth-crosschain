@@ -17,7 +17,7 @@ path = "src/main.rs"
 default = ["pyth-wormhole-attester/client", "wormhole-bridge-solana/client", "pyth-wormhole-attester/trace"]
 
 [dependencies]
-borsh = "=0.9.3"
+borsh = "=1.6.1"
 clap = {version = "3.1.18", features = ["derive"]}
 env_logger = "0.8.4"
 log = "0.4.14"
